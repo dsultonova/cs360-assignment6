@@ -1,0 +1,10 @@
+git log --graph --format='%h %ad %s' --date=iso --all
+
+* f4d4162 2026-12-11 17:18:01 +0500 Add final evidence and refactoring notes
+* 3528894 2026-12-11 17:16:34 +0500 RF-04: Use domain names and named priority predicates
+* e5a8f5e 2026-12-11 17:16:05 +0500 RF-03: Move thresholds, ranks and labels into src/policy.js
+* c5e0c44 2026-12-11 17:15:33 +0500 RF-02: Split buildMaintenanceReport into steps
+* 8b32c45 2026-12-11 17:15:01 +0500 RF-01: Share one elapsed-hours helper for date logic
+* 62b3b3d 2026-12-11 17:14:36 +0500 Add characterization tests for policy boundaries
+* d9d1c35 2026-12-11 17:14:36 +0500 Save baseline lint, test and CLI output
+* 8808e45 2026-12-11 17:14:05 +0500 Import CS360 Assignment 6 starter

@@ -12,3 +12,6 @@ cbe5824 RF-03: Move thresholds, ranks and labels into src/policy.js | 14/14  | 0
 4effd98 Add final evidence and refactoring notes                   | 14/14  | 0             | identical
 9ba0bd6 Add git history evidence                                   | 14/14  | 0             | identical
 ce44887 Pin line endings to LF so evidence files match on every OS | 14/14  | 0             | identical
+aa5172f Refresh per-commit evidence for final history              | 14/14  | 0             | identical
+b8d9770 Refresh git history evidence                               | 14/14  | 0             | identical
+0c86dfd Add GitHub screenshots and student details                 | 14/14  | 0             | identical

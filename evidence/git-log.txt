@@ -1,5 +1,8 @@
 git log --graph --format='%h %ad %s' --date=iso --all
+(history up to the commit before this file was added)
 
+* 0c86dfd 2026-12-11 20:47:31 +0500 Add GitHub screenshots and student details
+* b8d9770 2026-12-11 18:01:29 +0500 Refresh git history evidence
 * aa5172f 2026-12-11 18:01:29 +0500 Refresh per-commit evidence for final history
 * ce44887 2026-12-11 17:18:17 +0500 Pin line endings to LF so evidence files match on every OS
 * 9ba0bd6 2026-12-11 17:18:01 +0500 Add git history evidence

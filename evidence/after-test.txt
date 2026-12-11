@@ -2,20 +2,20 @@
 > cs360-assignment6-starter@1.0.0 test
 > node --test
 
-✔ a low-impact request becomes HIGH at exactly 72 hours (0.9261ms)
-✔ a low-impact request becomes MEDIUM at exactly 24 hours (0.1392ms)
-✔ a medium-impact request is MEDIUM even when it is new (0.1194ms)
-✔ overdue starts at exactly 24 hours, not one minute earlier (0.4649ms)
-✔ a request created in the future has age 0h (0.2353ms)
-✔ an unknown status is labelled Open but counted only in the total (0.1893ms)
-✔ ties on priority and age are broken by workflow status order (0.7765ms)
-✔ an empty list produces a report with zero counts (0.0974ms)
-✔ a non-array input is rejected (0.2935ms)
-✔ an invalid 'now' value is reported against the first request (0.1629ms)
-✔ the sample report keeps its current text (1.107ms)
-✔ a high-impact request is high priority even when it is new (0.2219ms)
-✔ done requests do not count as overdue (0.1717ms)
-✔ an invalid date identifies the request (0.8712ms)
+✔ a low-impact request becomes HIGH at exactly 72 hours (1.135ms)
+✔ a low-impact request becomes MEDIUM at exactly 24 hours (0.1606ms)
+✔ a medium-impact request is MEDIUM even when it is new (0.1302ms)
+✔ overdue starts at exactly 24 hours, not one minute earlier (0.2373ms)
+✔ a request created in the future has age 0h (0.1216ms)
+✔ an unknown status is labelled Open but counted only in the total (0.14ms)
+✔ ties on priority and age are broken by workflow status order (0.748ms)
+✔ an empty list produces a report with zero counts (0.1213ms)
+✔ a non-array input is rejected (0.3556ms)
+✔ an invalid 'now' value is reported against the first request (0.526ms)
+✔ the sample report keeps its current text (1.6727ms)
+✔ a high-impact request is high priority even when it is new (0.3361ms)
+✔ done requests do not count as overdue (0.1341ms)
+✔ an invalid date identifies the request (0.395ms)
 ℹ tests 14
 ℹ suites 0
 ℹ pass 14
@@ -23,4 +23,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 162.2595
+ℹ duration_ms 130.3872

@@ -2,3 +2,6 @@
 > cs360-assignment6-starter@1.0.0 lint
 > eslint src test
 
+
+Result: ESLint reported no problems (0 errors, 0 warnings). Exit code: 0
+Compare with evidence/before-lint.txt: 9 warnings.

@@ -1,0 +1,11 @@
+Checks run at every commit on branch refactor/code-improvement
+(each commit checked out in a separate worktree; CLI = npm start output compared with evidence/before-cli.txt)
+
+Commit                                                           | Tests  | Lint warnings | CLI output
+8808e45 Import CS360 Assignment 6 starter                        | 4/4    | 9             | identical
+d9d1c35 Save baseline lint, test and CLI output                  | 4/4    | 9             | identical
+62b3b3d Add characterization tests for policy boundaries         | 14/14  | 9             | identical
+8b32c45 RF-01: Share one elapsed-hours helper for date logic     | 14/14  | 7             | identical
+c5e0c44 RF-02: Split buildMaintenanceReport into steps           | 14/14  | 4             | identical
+e5a8f5e RF-03: Move thresholds, ranks and labels into src/policy.js | 14/14  | 0             | identical
+3528894 RF-04: Use domain names and named priority predicates    | 14/14  | 0             | identical

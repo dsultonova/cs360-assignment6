@@ -1,7 +1,7 @@
 import { DONE_STATUS, OVERDUE_AFTER_HOURS } from "./policy.js";
 import { elapsedHours } from "./time.js";
 
-export function isOverdueFor(createdAt, nowText, status) {
+export function isOverdue(createdAt, nowText, status) {
   if (status === DONE_STATUS) {
     return false;
   }

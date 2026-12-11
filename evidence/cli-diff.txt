@@ -1,0 +1,4 @@
+Comparison of CLI output (npm start): baseline vs. after refactoring
+Command: diff evidence/before-cli.txt evidence/after-cli.txt
+
+Result: no differences. The sample report is byte-for-byte unchanged.

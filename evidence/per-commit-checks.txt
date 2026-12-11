@@ -1,0 +1,17 @@
+Checks run at every commit on branch refactor/code-improvement
+(each commit checked out in a separate worktree; CLI = npm start output compared with evidence/before-cli.txt)
+
+Commit                                                             | Tests  | Lint warnings | CLI output
+b7569e3 Import CS360 Assignment 6 starter                          | 4/4    | 9             | identical
+c3f9c37 Save baseline lint, test and CLI output                    | 4/4    | 9             | identical
+16ba9f0 Add characterization tests for policy boundaries           | 14/14  | 9             | identical
+5f978f9 RF-01: Share one elapsed-hours helper for date logic       | 14/14  | 7             | identical
+3dd968b RF-02: Split buildMaintenanceReport into steps             | 14/14  | 4             | identical
+cbe5824 RF-03: Move thresholds, ranks and labels into src/policy.js | 14/14  | 0             | identical
+8dc78b5 RF-04: Use domain names and named priority predicates      | 14/14  | 0             | identical
+4effd98 Add final evidence and refactoring notes                   | 14/14  | 0             | identical
+9ba0bd6 Add git history evidence                                   | 14/14  | 0             | identical
+ce44887 Pin line endings to LF so evidence files match on every OS | 14/14  | 0             | identical
+aa5172f Refresh per-commit evidence for final history              | 14/14  | 0             | identical
+b8d9770 Refresh git history evidence                               | 14/14  | 0             | identical
+0c86dfd Add GitHub screenshots and student details                 | 14/14  | 0             | identical

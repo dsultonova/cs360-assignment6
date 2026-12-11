@@ -1,6 +1,9 @@
 # CS360 Assignment 6: Refactoring notes
 
-Branch: `refactor/code-improvement` (base: `main` = unmodified starter)
+**Student:** Dilnavoz Sultonova (ID 240445)
+**Repository:** https://github.com/dsultonova/cs360-assignment6
+**Pull request:** https://github.com/dsultonova/cs360-assignment6/pull/1
+**Branch:** `refactor/code-improvement` (base: `main` = unmodified starter)
 
 ## Result at a glance
 
